@@ -2,7 +2,11 @@
 
 <img src="https://raw.githubusercontent.com/ofand04/ofand04/main/assets/night-sky.svg" width="100%" alt="Animated night sky with stars and mountains">
 
-# I'm ofan04
+# I'm 
+<div align="center">
+    <img src="assets/file_00000000d03481f493d66e8085afaafc.gif"
+width="220" alt="OFAN04">
+</div>
 
  **·Vibe Code · Open-source enthusiast ·** <picture>
   <source srcset="https://fonts.gstatic.com/s/e/notoemoji/latest/1f480/512.webp" type="image/webp">
