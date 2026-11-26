@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#080e25"/>
+      <stop offset="0.7" stop-color="#202b4a"/>
+      <stop offset="1" stop-color="#69465a"/>
+    </linearGradient>
+    <linearGradient id="horizon" x2="0" y2="1">
+      <stop stop-color="#d88d72"/>
+      <stop offset="1" stop-color="#e6b77e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="250" rx="18" fill="url(#sky)"/>
+
+  <!-- Distant stars -->
+  <g fill="#f7e5c3">
+    <circle cx="80" cy="48" r="1.7">
+      <animate attributeName="opacity" values=".25;1;.25" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="180" cy="100" r="2">
+      <animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="300" cy="38" r="1.5">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="410" cy="82" r="2">
+      <animate attributeName="opacity" values="1;.3;1" dur="3.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="520" cy="35" r="1.8">
+      <animate attributeName="opacity" values=".2;1;.2" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="650" cy="90" r="1.6">
+      <animate attributeName="opacity" values="1;.2;1" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="750" cy="43" r="2">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="875" cy="95" r="1.8">
+      <animate attributeName="opacity" values="1;.25;1" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Small drifting stars -->
+  <g fill="#fff0cf">
+    <path d="M120 145 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M350 120 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;.3;1" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M580 135 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".3;1;.3" dur="3.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M820 145 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;.25;1" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Shooting star -->
+  <path d="M0 0 L-35 -12" stroke="#fff0d0" stroke-width="2" stroke-linecap="round" opacity="0">
+    <animateMotion path="M680 25 L850 105" dur="5s" begin="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" dur="5s" begin="2s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Crescent moon -->
+  <path d="M820 35 A25 25 0 1 1 795 70 A20 20 0 0 0 820 35Z" fill="#f3d8a5">
+    <animate attributeName="opacity" values=".85;1;.85" dur="5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Distant mountains -->
+  <path d="M0 205 L120 150 L220 195 L350 135 L490 202 L620 150 L760 200 L875 145 L960 190 V250 H0Z" fill="#303b59"/>
+  <path d="M0 220 L170 185 L300 218 L470 175 L640 220 L800 180 L960 220 V250 H0Z" fill="#49506c"/>
+
+  <!-- Warm horizon -->
+  <path d="M0 230 Q240 205 480 230 T960 220 V250 H0Z" fill="url(#horizon)" opacity=".8"/>
+
+  <!-- Profile title -->
+  <text x="480" y="105" text-anchor="middle"
+        fill="#f6e7ca" font-family="Georgia,serif"
+        font-size="42" letter-spacing="5">
+    OFAN DAY
+  </text>
+  <text x="480" y="135" text-anchor="middle"
+        fill="#d8b78e" font-family="monospace"
+        font-size="12" letter-spacing="4">
+    BUILDING · LEARNING · EXPLORING
+  </text>
+</svg>
